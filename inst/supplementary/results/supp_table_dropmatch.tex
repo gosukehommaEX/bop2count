@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Operating characteristics of dropout designs under a common target type I error rate and under fixed cutoff parameters, at null rate 0.8, alternative rate 0.4, dispersion 1, and $M = 4$ exposure units, with cumulative sample sizes 15, 25, 35, 45, and 55. The row without dropout is the common-exposure design selected at the target type I error rate of 0.10, which attains 0.098. Recalibrated designs are selected by the same two-step rule with the target set to the unrounded type I error rate of the design without dropout. They all have $\lambda = 0.96$ and differ in the selected cutoff shape $\gamma$. Fixed cutoff applies the cutoff function selected without dropout on the same grid, $\lambda = 0.96$ and $\gamma = 0.60$, to each dropout process without recalibration. $\zeta$ is the probability of dropout before the end of the planned follow-up, and ${\rm EN}_{{\rm H}_0}$ is the expected sample size under the null hypothesis.}
+\label{tab:dropmatch}
+\vspace{0.6em}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr@{\hspace{14pt}}rrrrrrr}
+\hline
+ & & \multicolumn{4}{c}{Recalibrated} & \multicolumn{3}{c}{Fixed cutoff} \\
+\cline{3-6} \cline{7-9}
+Dropout law & $\zeta$ & $\gamma$ & Type I error rate & Power & ${\rm EN}_{{\rm H}_0}$ & Type I error rate & Power & ${\rm EN}_{{\rm H}_0}$ \\
+\hline
+None & 0 & 0.60 & 0.098 & 0.949 & 30.21 & 0.098 & 0.949 & 30.21 \\
+Uniform & 0.1 & 0.80 & 0.097 & 0.950 & 32.75 & 0.092 & 0.939 & 30.41 \\
+ & 0.2 & 0.88 & 0.098 & 0.942 & 33.74 & 0.091 & 0.928 & 30.53 \\
+ & 0.3 & 0.88 & 0.098 & 0.930 & 33.83 & 0.091 & 0.914 & 30.58 \\
+ & 0.4 & 0.92 & 0.098 & 0.916 & 34.37 & 0.090 & 0.898 & 30.61 \\
+Exponential & 0.1 & 0.80 & 0.097 & 0.949 & 32.75 & 0.092 & 0.939 & 30.41 \\
+ & 0.2 & 0.88 & 0.098 & 0.941 & 33.75 & 0.091 & 0.927 & 30.54 \\
+ & 0.3 & 0.84 & 0.097 & 0.926 & 33.41 & 0.091 & 0.912 & 30.59 \\
+ & 0.4 & 0.88 & 0.097 & 0.910 & 33.98 & 0.091 & 0.892 & 30.63 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{Continuous-time benchmark of a dropout design at null rate 0.8, alternative rate 0.4, dispersion 1, and a dropout probability of 0.4, with cumulative sample sizes 10, 20, and 30. A boundary calibrated at $M = 16$ is evaluated deterministically at each discrete resolution and against a continuous-time reference obtained by simulating continuous dropout times with 200,000 replicates, for which the Monte Carlo standard error is below 0.002. Because the discrete model counts only completed exposure units, it understates the realized exposure and the discrete power approaches the reference from below.}
+\label{tab:continuous}
+\vspace{0.6em}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrr}
+\hline
+Law & Resolution & Type I error rate & Power \\
+\hline
+Uniform & 4 & 0.100 & 0.740 \\
+ & 8 & 0.100 & 0.751 \\
+ & 16 & 0.100 & 0.756 \\
+ & 32 & 0.099 & 0.758 \\
+ & 64 & 0.099 & 0.759 \\
+ & Continuous & 0.099 & 0.760 \\
+Exponential & 4 & 0.100 & 0.732 \\
+ & 8 & 0.100 & 0.743 \\
+ & 16 & 0.100 & 0.749 \\
+ & 32 & 0.099 & 0.751 \\
+ & 64 & 0.099 & 0.752 \\
+ & Continuous & 0.100 & 0.752 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Exposure-resolution validation of a dropout design under a uniform dropout of 0.2, with cumulative sample sizes 10, 20, and 30 and a target one-sided type I error rate of 0.10. $M$ is the number of discrete exposure units the planned follow-up is divided into. Recalibrated selects a design at each resolution. Fixed boundary calibrates at $M = 8$ and evaluates the same cutoff at the other resolutions without recalibration. ${\rm EN}_{{\rm H}_0}$ is the expected sample size under the null hypothesis.}
+\label{tab:mconv}
+\vspace{0.6em}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+Calibration & $M$ & Type I error rate & Power & ${\rm EN}_{{\rm H}_0}$ \\
+\hline
+Recalibrated & 4 & 0.099 & 0.780 & 18.60 \\
+ & 8 & 0.099 & 0.787 & 18.84 \\
+ & 16 & 0.099 & 0.788 & 18.81 \\
+ & 32 & 0.100 & 0.793 & 19.08 \\
+ & 64 & 0.100 & 0.793 & 19.08 \\
+Fixed boundary & 4 & 0.101 & 0.784 & 18.87 \\
+ & 8 & 0.099 & 0.787 & 18.84 \\
+ & 16 & 0.099 & 0.788 & 18.81 \\
+ & 32 & 0.099 & 0.789 & 18.80 \\
+ & 64 & 0.099 & 0.789 & 18.80 \\
+\hline
+\end{tabular}
+\end{table}

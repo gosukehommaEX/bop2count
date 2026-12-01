@@ -1,0 +1,36 @@
+Package: bop2count
+Type: Package
+Title: Bayesian Optimal Phase II Designs for Count Endpoints
+Version: 0.1.0
+Authors@R: person(
+    given  = "Gosuke",
+    family = "Homma",
+    role   = c("aut", "cre"),
+    email  = "my.name.is.gosuke@gmail.com"
+  )
+Description: Computes Bayesian optimal phase II (BOP2) designs for single-group
+    trials with overdispersed count endpoints modeled as negative binomial.
+    Operating characteristics (type I error, power, expected sample size, and
+    probability of early termination) are obtained by deterministic recursion
+    rather than trial-level simulation. The package covers a single count
+    endpoint and an extension that accounts for patient dropout through the
+    realized exposure. The methodology follows the BOP2 framework of Zhou, Lee
+    and Yuan (2017) <doi:10.1002/sim.7338>.
+URL: https://github.com/gosukehommaEX/bop2count
+BugReports: https://github.com/gosukehommaEX/bop2count/issues
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    graphics,
+    grDevices,
+    Rcpp,
+    stats
+LinkingTo:
+    Rcpp,
+    RcppArmadillo
+Suggests:
+    ggplot2,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Computational cost of evaluating the design of Table~\ref{tab:montecarlo} deterministically and by simulation. The Monte Carlo standard error is that of an estimated type I error rate near 0.10 at the stated number of replicates, and is zero for the deterministic evaluation, which is exact up to the truncation tolerance and floating-point precision. Time per design covers both the null and the alternative rate. Time for the search covers the 627 distinct integer boundaries the grid produces, measured for the deterministic method and projected from the per-design cost for the Monte Carlo method. Timings were obtained on a single core and are indicative rather than exact.}
+\label{tab:runtime}
+\vspace{0.6em}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+Method & Replicates & Monte Carlo standard error & Time per design & Time for the search \\
+\hline
+Deterministic & -- & 0 & 3 ms & 2.0 s \\
+Monte Carlo & 10000 & 0.0030 & 0.3 s & 2.9 min \\
+Monte Carlo & 100000 & 0.0009 & 2.5 s & 26.1 min \\
+Monte Carlo & 1000000 & 0.0003 & 27.0 s & 4.7 h \\
+\hline
+\end{tabular}
+\end{table}

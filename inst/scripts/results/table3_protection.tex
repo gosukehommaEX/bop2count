@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\spacingset{1}
+\caption{Dispersion calibration strategies over the plausible dispersion set 0.5, 0.75, 1, 1.5, and 2, at null rate 0.8, alternative rate 0.4, cumulative sample sizes 15, 25, 35, 45, and 55, and a target one-sided type I error rate of 0.10. Nominal constrains the type I error rate at dispersion 1, Smallest constrains it at dispersion 0.5, Range-wise constrains the maximum over the set, and Prior average constrains the average weighted by the lognormal density on the set with median 1 and log standard deviation 0.5, normalized over the five values. Nominal type I error rate is evaluated at dispersion 1, prior-averaged type I error rate is the lognormal-weighted average over the set, and worst-case type I error rate is the maximum over the set, so each strategy is constrained on one of these three columns. Power is evaluated at dispersion 1. In these scenarios the range-wise strategy coincides with calibration at the smallest dispersion.}
+\label{tab:protection}
+\vspace{0.6em}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\hline
+ & & & \multicolumn{3}{c}{Type I error rate} & \\
+\cline{4-6}
+Strategy & $\lambda$ & $\gamma$ & Nominal & Prior-averaged & Worst-case & Power \\
+\hline
+Nominal & 0.95 & 0.57 & 0.098 & 0.107 & 0.135 & 0.949 \\
+Smallest & 0.98 & 0.59 & 0.065 & 0.073 & 0.100 & 0.929 \\
+Range-wise & 0.98 & 0.59 & 0.065 & 0.073 & 0.100 & 0.929 \\
+Prior average & 0.97 & 1.00 & 0.088 & 0.098 & 0.129 & 0.957 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Operating characteristics of a dropout design calibrated under a uniform dropout probability of 0.2 and evaluated under other dropout processes without recalibration, at null rate 0.8, alternative rate 0.4, dispersion 1, and $M = 8$ exposure units, with cumulative sample sizes 10, 20, and 30 and a target one-sided type I error rate of 0.10. $\zeta$ is the probability of dropout before the end of the planned follow-up. The row marked assumed reproduces the design assumption and is the reference for the remaining rows. ${\rm EN}_{{\rm H}_0}$ is the expected sample size under the null hypothesis.}
+\label{tab:dropmis}
+\vspace{0.6em}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrr}
+\hline
+True dropout law & True $\zeta$ & Type I error rate & Power & ${\rm EN}_{{\rm H}_0}$ \\
+\hline
+Uniform & 0.05 & 0.101 & 0.816 & 18.94 \\
+ & 0.2 (assumed) & 0.099 & 0.787 & 18.84 \\
+ & 0.35 & 0.098 & 0.756 & 18.90 \\
+Exponential & 0.05 & 0.101 & 0.816 & 18.94 \\
+ & 0.2 & 0.099 & 0.785 & 18.84 \\
+ & 0.35 & 0.099 & 0.751 & 18.92 \\
+\hline
+\end{tabular}
+\end{table}

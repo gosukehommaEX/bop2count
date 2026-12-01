@@ -1,0 +1,41 @@
+\begin{table}[htbp]
+\centering
+\spacingset{1}
+\caption{Comparator designs across two null rates and three dispersions, with the alternative rate equal to half the null rate, cumulative sample sizes 15, 25, 35, 45, and 55, and an exposure of one unit per patient. ${\rm H}_0$ is the null event rate per unit of exposure and $\kappa$ is the negative binomial dispersion. Every design is calibrated to a target one-sided type I error rate of 0.10 under the same negative binomial sampling model and selected by the same two-step rule, and Section~S11 of the supplementary material specifies each comparator. At analyses 1 to 4 the trial stops for futility when the cumulative count is at or above the futility boundary. At analysis 5 the null hypothesis is rejected when the cumulative count is below it. The fixed-sample design analyzes only at the maximum sample size, so it has no interim boundary, shown as a dash, and always enrolls 55 patients. ${\rm EN}_{{\rm H}_0}$ and ${\rm EN}_{{\rm H}_1}$ are the expected sample size under the null and the alternative.}
+\label{tab:comparator}
+\vspace{0.6em}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrlrrrrrrrrr}
+\hline
+ & & & \multicolumn{5}{c}{Futility boundary} & & & & \\
+\cline{4-8}
+${\rm H}_0$ & $\kappa$ & Design & 1 & 2 & 3 & 4 & 5 & Type I error rate & Power & ${\rm EN}_{{\rm H}_0}$ & ${\rm EN}_{{\rm H}_1}$ \\
+\hline
+0.6 & 0.5 & Proposed & 9 & 14 & 18 & 22 & 24 & 0.099 & 0.837 & 27.99 & 50.62 \\
+ &  & Predictive probability & 9 & 14 & 18 & 22 & 24 & 0.099 & 0.837 & 27.99 & 50.62 \\
+ &  & Constant cutoff & 6 & 11 & 17 & 22 & 27 & 0.075 & 0.637 & 20.73 & 41.22 \\
+ &  & Fixed sample & -- & -- & -- & -- & 23 & 0.100 & 0.876 & 55.00 & 55.00 \\
+ & 1 & Proposed & 10 & 15 & 19 & 23 & 25 & 0.099 & 0.918 & 30.15 & 53.09 \\
+ &  & Predictive probability & 10 & 15 & 19 & 23 & 25 & 0.099 & 0.918 & 30.15 & 53.09 \\
+ &  & Constant cutoff & 7 & 12 & 18 & 23 & 29 & 0.095 & 0.773 & 21.89 & 46.37 \\
+ &  & Fixed sample & -- & -- & -- & -- & 24 & 0.088 & 0.927 & 55.00 & 55.00 \\
+ & 2 & Proposed & 10 & 15 & 19 & 23 & 26 & 0.100 & 0.944 & 29.70 & 53.55 \\
+ &  & Predictive probability & 10 & 15 & 19 & 23 & 26 & 0.100 & 0.944 & 29.70 & 53.55 \\
+ &  & Constant cutoff & 7 & 13 & 18 & 24 & 29 & 0.091 & 0.802 & 21.60 & 47.32 \\
+ &  & Fixed sample & -- & -- & -- & -- & 25 & 0.091 & 0.959 & 55.00 & 55.00 \\
+0.8 & 0.5 & Proposed & 13 & 20 & 25 & 30 & 32 & 0.100 & 0.894 & 30.42 & 52.72 \\
+ &  & Predictive probability & 12 & 18 & 23 & 29 & 33 & 0.099 & 0.870 & 27.40 & 51.29 \\
+ &  & Constant cutoff & 9 & 16 & 23 & 30 & 37 & 0.097 & 0.757 & 22.45 & 45.84 \\
+ &  & Fixed sample & -- & -- & -- & -- & 31 & 0.094 & 0.905 & 55.00 & 55.00 \\
+ & 1 & Proposed & 13 & 20 & 26 & 31 & 34 & 0.098 & 0.949 & 30.21 & 53.73 \\
+ &  & Predictive probability & 13 & 20 & 26 & 31 & 34 & 0.098 & 0.949 & 30.21 & 53.73 \\
+ &  & Constant cutoff & 9 & 16 & 24 & 31 & 38 & 0.081 & 0.793 & 21.06 & 46.99 \\
+ &  & Fixed sample & -- & -- & -- & -- & 33 & 0.091 & 0.963 & 55.00 & 55.00 \\
+ & 2 & Proposed & 14 & 21 & 27 & 32 & 35 & 0.099 & 0.979 & 32.67 & 54.56 \\
+ &  & Predictive probability & 14 & 21 & 27 & 32 & 35 & 0.099 & 0.979 & 32.67 & 54.56 \\
+ &  & Constant cutoff & 10 & 17 & 24 & 32 & 39 & 0.093 & 0.883 & 22.17 & 50.49 \\
+ &  & Fixed sample & -- & -- & -- & -- & 34 & 0.085 & 0.982 & 55.00 & 55.00 \\
+\hline
+\end{tabular}
+\end{table}
